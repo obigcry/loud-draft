@@ -1,0 +1,28 @@
+{
+  "modos": [
+    {
+      "name": "PIQUE-GEMA",
+      "image": "./assets/img/draft-brawl/modo-jogo/pique-gema.png"
+    },
+    {
+      "name": "CAÇA-ESTRELAS",
+      "image": "./assets/img/draft-brawl/modo-jogo/caca-estrelas.png"
+    },
+    {
+      "name": "FUTE-BRAWL",
+      "image": "./assets/img/draft-brawl/modo-jogo/fute-brawl.png"
+    },
+    {
+      "name": "ROUBO",
+      "image": "./assets/img/draft-brawl/modo-jogo/roubo.png"
+    },
+    {
+      "name": "NOCAUTE",
+      "image": "./assets/img/draft-brawl/modo-jogo/nocaute.png"
+    },
+    {
+      "name": "ZONA ESTRATÉGICA",
+      "image": "./assets/img/draft-brawl/modo-jogo/zona-estrategica.png"
+    }
+  ]
+}

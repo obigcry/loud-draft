@@ -1,0 +1,30 @@
+.button-bg {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding: 20px 10px;
+}
+.button-container {
+  max-width: 1080px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  background: linear-gradient(
+    to right,
+    var(--col-dourado),
+    var(--col-douradodark)
+  );
+}
+.button-container .btn {
+  padding: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .button-container .btn {
+    padding: 15px;
+  }
+}

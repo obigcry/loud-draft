@@ -1,0 +1,474 @@
+{
+  "brawlers": [
+    {
+      "name": "8-bit",
+      "id": "8bit",
+      "image": "./assets/img/draft-brawl/brawlers/8-bit.png"
+    },
+    {
+      "name": "Amber",
+      "id": "Amber",
+      "image": "./assets/img/draft-brawl/brawlers/amber.png"
+    },
+    {
+      "name": "Ash",
+      "id": "Ash",
+      "image": "./assets/img/draft-brawl/brawlers/ash.png"
+    },
+    {
+      "name": "Barley",
+      "id": "Barley",
+      "image": "./assets/img/draft-brawl/brawlers/barley.png"
+    },
+    {
+      "name": "Bea",
+      "id": "Bea",
+      "image": "./assets/img/draft-brawl/brawlers/bea.png"
+    },
+    {
+      "name": "bele",
+      "id": "bele",
+      "image": "./assets/img/draft-brawl/brawlers/bele.png"
+    },
+    {
+      "name": "bibi",
+      "id": "bibi",
+      "image": "./assets/img/draft-brawl/brawlers/bibi.png"
+    },
+    {
+      "name": "bo",
+      "id": "bo",
+      "image": "./assets/img/draft-brawl/brawlers/bo.png"
+    },
+    {
+      "name": "bonnie",
+      "id": "bonnie",
+      "image": "./assets/img/draft-brawl/brawlers/bonnie.png"
+    },
+    {
+      "name": "brock",
+      "id": "brock",
+      "image": "./assets/img/draft-brawl/brawlers/brock.png"
+    },
+    {
+      "name": "bull",
+      "id": "bull",
+      "image": "./assets/img/draft-brawl/brawlers/bull.png"
+    },
+    {
+      "name": "buster",
+      "id": "buster",
+      "image": "./assets/img/draft-brawl/brawlers/buster.png"
+    },
+    {
+      "name": "buzz",
+      "id": "buzz",
+      "image": "./assets/img/draft-brawl/brawlers/buzz.png"
+    },
+    {
+      "name": "byron",
+      "id": "byron",
+      "image": "./assets/img/draft-brawl/brawlers/byron.png"
+    },
+    {
+      "name": "carl",
+      "id": "carl",
+      "image": "./assets/img/draft-brawl/brawlers/carl.png"
+    },
+    {
+      "name": "chester",
+      "id": "chester",
+      "image": "./assets/img/draft-brawl/brawlers/chester.png"
+    },
+    {
+      "name": "colette",
+      "id": "colette",
+      "image": "./assets/img/draft-brawl/brawlers/colette.png"
+    },
+    {
+      "name": "colt",
+      "id": "colt",
+      "image": "./assets/img/draft-brawl/brawlers/colt.png"
+    },
+    {
+      "name": "coronel-ruffs",
+      "id": "coronel-ruffs",
+      "image": "./assets/img/draft-brawl/brawlers/coronel-ruffs.png"
+    },
+    {
+      "name": "darryl",
+      "id": "darryl",
+      "image": "./assets/img/draft-brawl/brawlers/darryl.png"
+    },
+    {
+      "name": "dynamike",
+      "id": "dynamike",
+      "image": "./assets/img/draft-brawl/brawlers/dynamike.png"
+    },
+    {
+      "name": "edgar",
+      "id": "edgar",
+      "image": "./assets/img/draft-brawl/brawlers/edgar.png"
+    },
+    {
+      "name": "emz",
+      "id": "emz",
+      "image": "./assets/img/draft-brawl/brawlers/emz.png"
+    },
+    {
+      "name": "eve",
+      "id": "eve",
+      "image": "./assets/img/draft-brawl/brawlers/eve.png"
+    },
+    {
+      "name": "fang",
+      "id": "fang",
+      "image": "./assets/img/draft-brawl/brawlers/fang.png"
+    },
+    {
+      "name": "frank",
+      "id": "frank",
+      "image": "./assets/img/draft-brawl/brawlers/frank.png"
+    },
+    {
+      "name": "gale",
+      "id": "gale",
+      "image": "./assets/img/draft-brawl/brawlers/gale.png"
+    },
+    {
+      "name": "gray",
+      "id": "gray",
+      "image": "./assets/img/draft-brawl/brawlers/gray.png"
+    },
+    {
+      "name": "griff",
+      "id": "griff",
+      "image": "./assets/img/draft-brawl/brawlers/griff.png"
+    },
+    {
+      "name": "grom",
+      "id": "grom",
+      "image": "./assets/img/draft-brawl/brawlers/grom.png"
+    },
+    {
+      "name": "gus",
+      "id": "gus",
+      "image": "./assets/img/draft-brawl/brawlers/gus.png"
+    },
+    {
+      "name": "jacky",
+      "id": "jacky",
+      "image": "./assets/img/draft-brawl/brawlers/jacky.png"
+    },
+    {
+      "name": "janet",
+      "id": "janet",
+      "image": "./assets/img/draft-brawl/brawlers/janet.png"
+    },
+    {
+      "name": "jessie",
+      "id": "jessie",
+      "image": "./assets/img/draft-brawl/brawlers/jessie.png"
+    },
+    {
+      "name": "leon",
+      "id": "leon",
+      "image": "./assets/img/draft-brawl/brawlers/leon.png"
+    },
+    {
+      "name": "lola",
+      "id": "lola",
+      "image": "./assets/img/draft-brawl/brawlers/lola.png"
+    },
+    {
+      "name": "lou",
+      "id": "lou",
+      "image": "./assets/img/draft-brawl/brawlers/lou.png"
+    },
+    {
+      "name": "mandy",
+      "id": "mandy",
+      "image": "./assets/img/draft-brawl/brawlers/mandy.png"
+    },
+    {
+      "name": "max",
+      "id": "max",
+      "image": "./assets/img/draft-brawl/brawlers/max.png"
+    },
+    {
+      "name": "meg",
+      "id": "meg",
+      "image": "./assets/img/draft-brawl/brawlers/meg.png"
+    },
+    {
+      "name": "mister-p",
+      "id": "mister-p",
+      "image": "./assets/img/draft-brawl/brawlers/mister-p.png"
+    },
+    {
+      "name": "mortis",
+      "id": "mortis",
+      "image": "./assets/img/draft-brawl/brawlers/mortis.png"
+    },
+    {
+      "name": "nita",
+      "id": "nita",
+      "image": "./assets/img/draft-brawl/brawlers/nita.png"
+    },
+    {
+      "name": "otis",
+      "id": "otis",
+      "image": "./assets/img/draft-brawl/brawlers/otis.png"
+    },
+    {
+      "name": "pam",
+      "id": "pam",
+      "image": "./assets/img/draft-brawl/brawlers/pam.png"
+    },
+    {
+      "name": "penny",
+      "id": "penny",
+      "image": "./assets/img/draft-brawl/brawlers/penny.png"
+    },
+    {
+      "name": "piper",
+      "id": "piper",
+      "image": "./assets/img/draft-brawl/brawlers/piper.png"
+    },
+    {
+      "name": "poco",
+      "id": "poco",
+      "image": "./assets/img/draft-brawl/brawlers/poco.png"
+    },
+    {
+      "name": "rico",
+      "id": "rico",
+      "image": "./assets/img/draft-brawl/brawlers/rico.png"
+    },
+    {
+      "name": "rosa",
+      "id": "rosa",
+      "image": "./assets/img/draft-brawl/brawlers/rosa.png"
+    },
+    {
+      "name": "sam",
+      "id": "sam",
+      "image": "./assets/img/draft-brawl/brawlers/sam.png"
+    },
+    {
+      "name": "sandy",
+      "id": "sandy",
+      "image": "./assets/img/draft-brawl/brawlers/sandy.png"
+    },
+    {
+      "name": "shelly",
+      "id": "shelly",
+      "image": "./assets/img/draft-brawl/brawlers/shelly.png"
+    },
+    {
+      "name": "spike",
+      "id": "spike",
+      "image": "./assets/img/draft-brawl/brawlers/spike.png"
+    },
+    {
+      "name": "sprout",
+      "id": "sprout",
+      "image": "./assets/img/draft-brawl/brawlers/sprout.png"
+    },
+    {
+      "name": "stu",
+      "id": "stu",
+      "image": "./assets/img/draft-brawl/brawlers/stu.png"
+    },
+    {
+      "name": "surge",
+      "id": "surge",
+      "image": "./assets/img/draft-brawl/brawlers/surge.png"
+    },
+    {
+      "name": "tick",
+      "id": "tick",
+      "image": "./assets/img/draft-brawl/brawlers/tick.png"
+    },
+    {
+      "name": "alli",
+      "id": "alli",
+      "image": "./assets/img/draft-brawl/brawlers/alli.webp"
+    },
+    {
+      "name": "angelo",
+      "id": "angelo",
+      "image": "./assets/img/draft-brawl/brawlers/angelo.webp"
+    },
+    {
+      "name": "berry",
+      "id": "berry",
+      "image": "./assets/img/draft-brawl/brawlers/berry.webp"
+    },
+    {
+      "name": "charlie",
+      "id": "charlie",
+      "image": "./assets/img/draft-brawl/brawlers/charlie.webp"
+    },
+    {
+      "name": "chuck",
+      "id": "chuck",
+      "image": "./assets/img/draft-brawl/brawlers/chuck.webp"
+    },
+    {
+      "name": "clancy",
+      "id": "clancy",
+      "image": "./assets/img/draft-brawl/brawlers/clancy.webp"
+    },
+    {
+      "name": "cordelius",
+      "id": "cordelius",
+      "image": "./assets/img/draft-brawl/brawlers/cordelius.webp"
+    },
+    {
+      "name": "corvo",
+      "id": "corvo",
+      "image": "./assets/img/draft-brawl/brawlers/corvo.png"
+    },
+    {
+      "name": "doug",
+      "id": "doug",
+      "image": "./assets/img/draft-brawl/brawlers/doug.webp"
+    },
+    {
+      "name": "draco",
+      "id": "draco",
+      "image": "./assets/img/draft-brawl/brawlers/draco.webp"
+    },
+    {
+      "name": "el-primo",
+      "id": "el-primo",
+      "image": "./assets/img/draft-brawl/brawlers/el-primo.webp"
+    },
+    {
+      "name": "eugenio",
+      "id": "eugenio",
+      "image": "./assets/img/draft-brawl/brawlers/eugenio.webp"
+    },
+    {
+      "name": "finx",
+      "id": "finx",
+      "image": "./assets/img/draft-brawl/brawlers/finx.webp"
+    },
+    {
+      "name": "hank",
+      "id": "hank",
+      "image": "./assets/img/draft-brawl/brawlers/hank.webp"
+    },
+    {
+      "name": "jae-young",
+      "id": "jae-young",
+      "image": "./assets/img/draft-brawl/brawlers/jae-yong.webp"
+    },
+    {
+      "name": "juju",
+      "id": "juju",
+      "image": "./assets/img/draft-brawl/brawlers/juju.webp"
+    },
+    {
+      "name": "kaze",
+      "id": "kaze",
+      "image": "./assets/img/draft-brawl/brawlers/kaze.webp"
+    },
+    {
+      "name": "kenji",
+      "id": "kenji",
+      "image": "./assets/img/draft-brawl/brawlers/kenji.webp"
+    },
+    {
+      "name": "kit",
+      "id": "kit",
+      "image": "./assets/img/draft-brawl/brawlers/kit.webp"
+    },
+    {
+      "name": "larry-e-lawrie",
+      "id": "larry-e-lawrie",
+      "image": "./assets/img/draft-brawl/brawlers/larry-e-lawrie.webp"
+    },
+    {
+      "name": "lily",
+      "id": "lily",
+      "image": "./assets/img/draft-brawl/brawlers/lily.webp"
+    },
+    {
+      "name": "lumi",
+      "id": "lumi",
+      "image": "./assets/img/draft-brawl/brawlers/lumi.webp"
+    },
+    {
+      "name": "maisie",
+      "id": "maisie",
+      "image": "./assets/img/draft-brawl/brawlers/maisie.webp"
+    },
+    {
+      "name": "meeple",
+      "id": "meeple",
+      "image": "./assets/img/draft-brawl/brawlers/meeple.webp"
+    },
+    {
+      "name": "melodie",
+      "id": "melodie",
+      "image": "./assets/img/draft-brawl/brawlers/melodie.webp"
+    },
+    {
+      "name": "mico",
+      "id": "mico",
+      "image": "./assets/img/draft-brawl/brawlers/mico.webp"
+    },
+    {
+      "name": "moe",
+      "id": "moe",
+      "image": "./assets/img/draft-brawl/brawlers/moe.webp"
+    },
+    {
+      "name": "nani",
+      "id": "nani",
+      "image": "./assets/img/draft-brawl/brawlers/nani.webp"
+    },
+    {
+      "name": "ollie",
+      "id": "ollie",
+      "image": "./assets/img/draft-brawl/brawlers/ollie.webp"
+    },
+    {
+      "name": "pearl",
+      "id": "pearl",
+      "image": "./assets/img/draft-brawl/brawlers/pearl.webp"
+    },
+    {
+      "name": "rt",
+      "id": "rt",
+      "image": "./assets/img/draft-brawl/brawlers/rt.webp"
+    },
+    {
+      "name": "shade",
+      "id": "shade",
+      "image": "./assets/img/draft-brawl/brawlers/shade.webp"
+    },
+    {
+      "name": "squeak",
+      "id": "squeak",
+      "image": "./assets/img/draft-brawl/brawlers/squeak.webp"
+    },
+    {
+      "name": "tara",
+      "id": "tara",
+      "image": "./assets/img/draft-brawl/brawlers/tara.webp"
+    },
+    {
+      "name": "trunk",
+      "id": "trunk",
+      "image": "./assets/img/draft-brawl/brawlers/trunk.webp"
+    },
+    {
+      "name": "willow",
+      "id": "willow",
+      "image": "./assets/img/draft-brawl/brawlers/willow.webp"
+    }
+  ]
+}

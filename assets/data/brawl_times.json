@@ -1,0 +1,114 @@
+{
+  "times": [
+    {
+      "name": "BC Gaming",
+      "id": "BC Gaming",
+      "image": "./assets/img/draft-brawl/times/bc-gaming-sa.webp"
+    },
+    {
+      "name": "Casa Brawl",
+      "id": "Casa Brawl",
+      "image": "./assets/img/draft-brawl/times/casa-brawl.webp"
+    },
+    {
+      "name": "Crazy Raccoon",
+      "id": "Crazy Raccoon",
+      "image": "./assets/img/draft-brawl/times/crazy-raccoon.webp"
+    },
+    {
+      "name": "Elevate",
+      "id": "Elevate",
+      "image": "./assets/img/draft-brawl/times/elevate.webp"
+    },
+    {
+      "name": "FUT Esports",
+      "id": "FUT Esports",
+      "image": "./assets/img/draft-brawl/times/fut-esports.webp"
+    },
+    {
+      "name": "HMBLE",
+      "id": "HMBLE",
+      "image": "./assets/img/draft-brawl/times/hmble.webp"
+    },
+    {
+      "name": "Inner Circle",
+      "id": "Inner Circle",
+      "image": "./assets/img/draft-brawl/times/inner-circle.webp"
+    },
+    {
+      "name": "LOUD",
+      "id": "LOUD",
+      "image": "./assets/img/draft-brawl/times/loud.webp"
+    },
+    {
+      "name": "NAVI",
+      "id": "NAVI",
+      "image": "./assets/img/draft-brawl/times/navi.webp"
+    },
+    {
+      "name": "Novo Esports",
+      "id": "Novo Espoprts",
+      "image": "./assets/img/draft-brawl/times/novo-esports.webp"
+    },
+    {
+      "name": "Papara Supermassive",
+      "id": "Papara Supermassive",
+      "image": "./assets/img/draft-brawl/times/papara-supermassive.webp"
+    },
+    {
+      "name": "Reject",
+      "id": "Reject",
+      "image": "./assets/img/draft-brawl/times/reject.webp"
+    },
+    {
+      "name": "Reply Totem",
+      "id": "Reply Totem",
+      "image": "./assets/img/draft-brawl/times/reply-totem.webp"
+    },
+    {
+      "name": "Rival Esports",
+      "id": "Rival Esports",
+      "image": "./assets/img/draft-brawl/times/rival-esports.webp"
+    },
+    {
+      "name": "SKCalalas",
+      "id": "SKCalalas",
+      "image": "./assets/img/draft-brawl/times/skcalalas.webp"
+    },
+    {
+      "name": "SK Gaming",
+      "id": "SK Gaming",
+      "image": "./assets/img/draft-brawl/times/sk-gaming.webp"
+    },
+    {
+      "name": "SpaceStation Gaming",
+      "id": "SpaceStation Gaming",
+      "image": "./assets/img/draft-brawl/times/spacestation-gaming.webp"
+    },
+    {
+      "name": "STMN Esports",
+      "id": "STMN Esports",
+      "image": "./assets/img/draft-brawl/times/stmn-esports.webp"
+    },
+    {
+      "name": "Team Heretics",
+      "id": "Team Heretics",
+      "image": "./assets/img/draft-brawl/times/team-heretics.webp"
+    },
+    {
+      "name": "Tribe Gaming",
+      "id": "Tribe Gaming",
+      "image": "./assets/img/draft-brawl/times/tribe-gaming.webp"
+    },
+    {
+      "name": "Xperion NXT",
+      "id": "Xperion NXT",
+      "image": "./assets/img/draft-brawl/times/xperion-nxt.webp"
+    },
+    {
+      "name": "Zeta Division",
+      "id": "Zeta Division",
+      "image": "./assets/img/draft-brawl/times/zeta-division.webp"
+    }
+  ]
+}

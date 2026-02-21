@@ -1,0 +1,106 @@
+.brawl-bg {
+  width: 100%;
+  height: auto;
+  padding: var(--padding-pc);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.brawl-container {
+  display: flex;
+  max-width: 1080px;
+  background-color: var(--col-wh);
+  cursor: pointer;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.brawl-conteudo {
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  gap: 20px;
+  padding: 20px;
+}
+.brawlers .card:last-child {
+  margin-bottom: 0;
+}
+/* CARD COM BRAWL E NOME */
+.brawlers .card {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 172px;
+  height: auto;
+  margin-bottom: 10px;
+  overflow: hidden;
+  background-color: var(--col-bk1);
+}
+/* IMAGEM DO BRAWL NO CARD */
+.brawl {
+  max-width: 180px;
+  max-height: 140px;
+  display: flex;
+  justify-content: center;
+}
+/* NOME DO BRAWL NO CARD */
+.card .nome {
+  width: 100%;
+  height: auto;
+  padding: 10px;
+  text-transform: capitalize;
+}
+
+.brawl-mid .mid-modo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  padding: 5px;
+  gap: 0px 5px;
+  background: linear-gradient(to right, var(--col-bk4), var(--col-bk1));
+}
+.modo-game {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mid-mapa {
+  overflow: hidden;
+  border: 10px solid var(--col-bk1);
+  max-width: 340px;
+  height: 400px;
+  background-color: var(--col-bk1);
+  box-sizing: border-box;
+}
+.mid-mapa > img {
+  height: 100%;
+}
+
+.mid-duelo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+  margin-top: 10px;
+  position: relative;
+  background-color: var(--col-bk1);
+}
+.mid-duelo::after {
+  background-position: center bottom;
+  background-repeat: repeat-x;
+  background: url("/assets/img/draft-brawl/grunge.png");
+  content: "";
+  display: block;
+  width: 100%;
+  height: 12px;
+  bottom: -10px;
+  left: 0;
+  position: absolute;
+}
+.mid-duelo .duelo-time {
+  cursor: pointer;
+}

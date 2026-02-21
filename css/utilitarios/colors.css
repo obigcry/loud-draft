@@ -1,0 +1,55 @@
+:root {
+  --col-bk: #000405;
+  --col-bk1: #000000;
+  --col-bk2: #0e0e0e;
+  --col-bk3: #1e1e1e;
+  --col-bk4: #1b1c1e;
+  --col-wh: #fdfdfd;
+  --col-wh2: #f6f6f6;
+  --col-dourado: #d39019;
+  --col-douradodark: #f39b03;
+  --col-red: #d41535;
+  --col-reddark: #c20322;
+  --col-blue: #00bfff;
+  --col-bluedark: #0000cd;
+}
+
+.col-bk {
+  color: var(--col-bk);
+}
+.col-bk1 {
+  color: var(--col-bk1);
+}
+.col-bk2 {
+  color: var(--col-bk2);
+}
+.col-bk3 {
+  color: var(--col-bk3);
+}
+.col-bk4 {
+  color: var(--col-bk4);
+}
+.col-wh {
+  color: var(--col-wh);
+}
+.col-wh2 {
+  color: var(--col-wh2);
+}
+.col-dourado {
+  color: var(--col-dourado);
+}
+.col-douradodark {
+  color: var(--col-douradodark);
+}
+.col-red {
+  color: var(--col-red);
+}
+.col-reddark {
+  color: var(--col-reddark);
+}
+.col-blue {
+  color: var(--col-blue);
+}
+.col-bluedark {
+  color: var(--col-bluedark);
+}

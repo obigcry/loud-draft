@@ -1,0 +1,16 @@
+{
+  "backgrounds": [
+    {
+      "name": "PADRAO",
+      "image": "./assets/img/draft-brawl/bg/bg-default.webp"
+    },
+    {
+      "name": "CBBS",
+      "image": "./assets/img/draft-brawl/bg/bg-cbbs.png"
+    },
+    {
+      "name": "MUNDIAL",
+      "image": "./assets/img/draft-brawl/bg/bg-mundial.png"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gerador de Draft da Loudinhos">
+  <title>DRAFT - Brawl Stars</title>
+  <link rel="shortcut icon" href="./assets/img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <header class="header-bg" role="banner" id="header-container">
+  </header>
+
+  <div class="marquee">
+    <div class="marquee-content" id="marquee-content">
+      <a href="https://loudinhos.com.br/" class="loudinhos links h-regular col-bk">Loudinhos.com.br</a>
+    </div>
+  </div>
+
+  <section class="brawl-bg">
+    <div class="brawl-container">
+      <div class="brawl-conteudo">
+        <!-- COLUNA ESQUERDA -->
+        <div class="brawlers left">
+          <div class="card" data-role="Brawler1">
+            <div class="brawl">
+              <img src="/assets/img/draft-brawl/brawlers/brawler-default.png" alt="default">
+            </div>
+            <div class="nome h-regular col-wh">
+              <p>Brawler1</p>
+            </div>
+          </div>
+          <div class="card" data-role="Brawler1">
+            <div class="brawl">
+              <img src="/assets/img/draft-brawl/brawlers/brawler-default.png" alt="default">
+            </div>
+            <div class="nome h-regular col-wh">
+              <p>Brawler2</p>
+            </div>
+          </div>
+          <div class="card" data-role="Brawler1">
+            <div class="brawl">
+              <img src="/assets/img/draft-brawl/brawlers/brawler-default.png" alt="default">
+            </div>
+            <div class="nome h-regular col-wh">
+              <p>Brawler3</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- COLUNA CENTRAL -->
+
+        <div class="brawl-mid">
+          <div class="mid-modo">
+            <div class="modo-game">
+              <img src="./assets/img/draft-brawl/modo-jogo/default.png" width="48px" height="48px" alt="modo de jogo">
+            </div>
+            <div class="modo-nome">
+              <h1 class="col-wh h-regular1">MODO DE JOGO</h1>
+            </div>
+          </div>
+          <div class="mid-mapa">
+            <img src="./assets/img/draft-brawl/mapas/mapa-default.png" alt="banner brawl">
+          </div>
+          <div class="mid-duelo">
+            <div class="duelo-time">
+              <img src="./assets/img/draft-brawl/times/default1.png" width="54px" height="54px" alt="logo time 1">
+            </div>
+            <h1 class="col-wh h-regular2">VS</h1>
+            <div class="duelo-time">
+              <img src="./assets/img/draft-brawl/times/default2.png" width="54px" height="54px" alt="logo time 2">
+            </div>
+          </div>
+        </div>
+
+        <!-- COLUNA DIREITA -->
+        <div class="brawlers right">
+          <div class="card" data-role="Brawler1">
+            <div class="brawl">
+              <img src="/assets/img/draft-brawl/brawlers/brawler-default.png" alt="default">
+            </div>
+            <div class="nome h-regular col-wh">
+              <p>Brawler1</p>
+            </div>
+          </div>
+          <div class="card" data-role="Brawler1">
+            <div class="brawl">
+              <img src="/assets/img/draft-brawl/brawlers/brawler-default.png" alt="default">
+            </div>
+            <div class="nome h-regular col-wh">
+              <p>Brawler2</p>
+            </div>
+          </div>
+          <div class="card" data-role="Brawler1">
+            <div class="brawl">
+              <img src="/assets/img/draft-brawl/brawlers/brawler-default.png" alt="default">
+            </div>
+            <div class="nome h-regular col-wh">
+              <p>Brawler3</p>
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- FIM CONTEUDO -->
+    </div> <!-- FIM CONTAINER -->
+  </section>
+
+  <div id="championModal" class="modal hidden">
+    <div class="modal-content col-wh">
+      <div class="modal-info">
+        <h1 id="modalTitle" class="h-regular2 col-green">Escolha:</h1>
+        <input type="text" id="searchInput" class="h-regular">
+      </div>
+      <ul id="championList" class="h-regular"></ul>
+    </div>
+  </div>
+
+  <section class="button-bg">
+    <div class="button-container">
+      <button class="btn col-bk h-semibold">GERAR IMAGEM</button>
+    </div>
+  </section>
+
+  <section class="tutorial-bg">
+    <div class="tutorial-container">
+      <ul class="tutorial h-semibold col-wh">
+        <li class="h-semibold2 col-wh title">COMO FAZER MEU DRAFT?</li>
+        <li class="passo">1 - Selecione um campeão por rota</li>
+        <li class="passo">TOP - JUNGLE - MID - ADC - SUPPORT</li>
+        <li class="passo">2 - Clique no botão "gerar imagem"</li>
+        <li class="passo">A imagem baixará automaticamente</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer-bg" role="contentinfo" id="footer-container">
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/geradorBrawl.js"></script>
+</body>
+
+</html>
