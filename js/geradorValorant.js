@@ -21,7 +21,6 @@ async function loadAgents() {
 loadAgents();
 
 function getAllAgents() {
-  // Flatten o objeto allAgents para uma lista única
   const agents = Object.values(allAgents).flat();
   const unique = [];
   const seen = new Set();
@@ -36,7 +35,6 @@ function getAllAgents() {
 }
 
 function filterByRole(role) {
-  // Retorna agentes pela role (lowercase)
   return allAgents[role.toLowerCase()] || [];
 }
 
@@ -57,15 +55,13 @@ document.querySelectorAll(".card").forEach((card) => {
     searchInput.value = "";
     searchInput.focus();
 
-    // Atualiza lista ao digitar no input
     searchInput.oninput = () => {
       const filtered = currentAgents.filter((agent) =>
-        agent.name.toLowerCase().includes(searchInput.value.toLowerCase())
+        agent.name.toLowerCase().includes(searchInput.value.toLowerCase()),
       );
       renderAgentList(filtered, agentList, card, modal);
     };
 
-    // Configura filtro por roles nos ícones
     document.querySelectorAll(".roles-valorant img").forEach((icon) => {
       icon.onclick = () => {
         const alt = icon.alt.toLowerCase();
@@ -83,14 +79,14 @@ document.querySelectorAll(".card").forEach((card) => {
         const role = alt.includes("controlador")
           ? "controlador"
           : alt.includes("iniciador")
-          ? "iniciador"
-          : alt.includes("flex")
-          ? "flex"
-          : alt.includes("sentinela")
-          ? "sentinela"
-          : alt.includes("duelista")
-          ? "duelista"
-          : "";
+            ? "iniciador"
+            : alt.includes("flex")
+              ? "flex"
+              : alt.includes("sentinela")
+                ? "sentinela"
+                : alt.includes("duelista")
+                  ? "duelista"
+                  : "";
 
         if (!role) return;
 
@@ -105,10 +101,10 @@ function renderAgentList(agents, listElement, card, modal) {
   listElement.innerHTML = "";
 
   const playerNames = {
-    card1: "pANcada",
-    card2: "Cauanzin",
+    card1: "erde",
+    card2: "cauanzin",
     card3: "Darker",
-    card4: "LukXo",
+    card4: "lukxo",
     card5: "Virtyy",
   };
 
@@ -123,7 +119,6 @@ function renderAgentList(agents, listElement, card, modal) {
         card.classList.add("champion-selected");
         card.innerText = "";
 
-        // Remove antigo role-info se existir
         const oldInfo = card.querySelector(".role-info");
         if (oldInfo) oldInfo.remove();
 
@@ -153,15 +148,6 @@ function renderAgentList(agents, listElement, card, modal) {
     });
 }
 
-// Definindo os backgrounds das cards (cor clara primeiro, depois escura)
-const cardBackgrounds = {
-  card1: ["#1c60c0ff", "#19212c"], // Controlador (claro, escuro)
-  card2: ["#5cc468ff", "#19212c"], // Iniciador
-  card3: ["#2e3841", "#19212c"], // Flex
-  card4: ["#df9f0aff", "#19212c"], // Sentinela
-  card5: ["#db244eff", "#19212c"], // Duelista
-};
-
 document
   .querySelector(".button-container")
   .addEventListener("click", async () => {
@@ -178,10 +164,10 @@ document
     const ctx = canvas.getContext("2d");
 
     const playerNames = {
-      card1: "pANcada",
-      card2: "Cauanzin",
+      card1: "erde",
+      card2: "cauanzin",
       card3: "Darker",
-      card4: "LukXo",
+      card4: "lukxo",
       card5: "Virtyy",
     };
 
@@ -203,24 +189,12 @@ document
           const slotWidth = 384;
           const slotHeight = 1080;
 
-          // Desenha o fundo do card com gradiente (60% claro embaixo, 40% escuro em cima)
-          const [lightColor, darkColor] = cardBackgrounds[card.id];
+          // AJUSTE DE CORES: Alternando entre #181818 (pares) e #242424 (ímpares)
+          const bgColor = i % 2 === 0 ? "#101010" : "#181818";
 
-          const gradient = ctx.createLinearGradient(
-            i * slotWidth,
-            0,
-            i * slotWidth,
-            slotHeight
-          );
-          gradient.addColorStop(0, darkColor);
-          gradient.addColorStop(0.3, darkColor);
-          gradient.addColorStop(0.9, lightColor);
-          gradient.addColorStop(1, lightColor);
-
-          ctx.fillStyle = gradient;
+          ctx.fillStyle = bgColor;
           ctx.fillRect(i * slotWidth, 0, slotWidth, slotHeight);
 
-          // Ajusta crop centralizado na proporção 384x1080
           const imgRatio = img.width / img.height;
           const slotRatio = slotWidth / slotHeight;
 
@@ -230,12 +204,10 @@ document
             srcHeight = img.height;
 
           if (imgRatio > slotRatio) {
-            // imagem mais larga, corta horizontalmente
             const newWidth = img.height * slotRatio;
             srcX = (img.width - newWidth) / 2;
             srcWidth = newWidth;
           } else {
-            // imagem mais alta, corta verticalmente
             const newHeight = img.width / slotRatio;
             srcY = (img.height - newHeight) / 2;
             srcHeight = newHeight;
@@ -250,7 +222,7 @@ document
             i * slotWidth,
             0,
             slotWidth,
-            slotHeight
+            slotHeight,
           );
 
           resolve();
@@ -261,48 +233,36 @@ document
         };
       });
 
-      // Desenha fundo e ícone com nome do player na parte inferior
-      const roleName = card.dataset.role.toLowerCase();
+      // Lógica do Texto (Mantendo fonte grande e sem ícones)
       const playerName = playerNames[card.id] || "";
+      const fontSize = 48;
+      const padding = 50;
+      const bgHeight = fontSize + padding * 2;
 
-      await new Promise((resolveIcon) => {
-        const roleImg = new Image();
-        roleImg.src = `./assets/img/roles/role-${roleName}.webp`;
-        roleImg.onload = () => {
-          const iconSize = 48;
-          const padding = 10;
-          const bgHeight = iconSize + 28 + padding * 3;
+      const centerX = i * 384 + 384 / 2;
+      const bgY = 1080 - bgHeight;
 
-          const centerX = i * 384 + 384 / 2;
-          const bgY = 1080 - bgHeight;
+      // Barra inferior translúcida
+      ctx.fillStyle = "rgba(0, 0, 0, 0.8)";
+      ctx.fillRect(i * 384, bgY, 384, bgHeight);
 
-          // Fundo sem espaço embaixo (transparência 0.7)
-          ctx.fillStyle = "rgba(0, 0, 0, 0.7)";
-          ctx.fillRect(i * 384, bgY, 384, bgHeight);
+      // Texto
+      ctx.font = `bold ${fontSize}px Space Grotesk, sans-serif`;
+      ctx.fillStyle = "#ffffff";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
 
-          ctx.drawImage(
-            roleImg,
-            centerX - iconSize / 2,
-            bgY + padding,
-            iconSize,
-            iconSize
-          );
+      ctx.fillText(playerName, centerX, bgY + bgHeight / 2);
 
-          ctx.font = "bold 28px Space Grotesk";
-          ctx.fillStyle = "#ffffff";
-          ctx.textAlign = "center";
-          ctx.fillText(playerName, centerX, bgY + padding + iconSize + 28);
-
-          resolveIcon();
-        };
-        roleImg.onerror = () => {
-          console.error("Erro ao carregar ícone da role: ", roleName);
-          resolveIcon();
-        };
-      });
+      // --- NOVA LÓGICA DA BORDA ---
+      // Desenha a borda de 4px na cor #101010 a partir da segunda imagem (índice > 0)
+      if (i > 0) {
+        ctx.fillStyle = "#101010";
+        // O X é posicionado em (i * 384) menos 2px para que a borda fique perfeitamente no centro da divisão.
+        ctx.fillRect(i * 384 - 2, 0, 4, 1080);
+      }
     }
 
-    // Gera e baixa a imagem final
     const dataURL = canvas.toDataURL("image/png");
     const link = document.createElement("a");
     link.href = dataURL;
