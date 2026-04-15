@@ -780,6 +780,12 @@
       "tags": ["Mage"]
     },
     {
+      "name": "Vel'Koz",
+      "id": "Velkoz",
+      "image": "./assets/img/draft-campeos/Velkoz_0.jpg",
+      "tags": ["Enchanter", "Support"]
+    },
+    {
       "name": "Vex",
       "id": "Vex",
       "image": "./assets/img/draft-campeos/Vex_0.jpg",
@@ -825,6 +831,12 @@
       "name": "Zed",
       "id": "Zed",
       "image": "./assets/img/draft-campeos/Zed_0.jpg",
+      "tags": ["Assassin"]
+    },
+    {
+      "name": "Zoe",
+      "id": "Zoe",
+      "image": "./assets/img/draft-campeos/Zoe_0.jpg",
       "tags": ["Assassin"]
     }
   ],
@@ -881,6 +893,12 @@
       "name": "Kalista",
       "id": "Kalista",
       "image": "./assets/img/draft-campeos/Kalista_0.jpg",
+      "tags": ["Marksman"]
+    },
+    {
+      "name": "Karma",
+      "id": "Karma",
+      "image": "./assets/img/draft-campeos/Karma_0.jpg",
       "tags": ["Marksman"]
     },
     {
@@ -974,6 +992,18 @@
       "tags": ["Marksman"]
     },
     {
+      "name": "Nilah",
+      "id": "Nilah",
+      "image": "./assets/img/draft-campeos/Nilah_0.jpg",
+      "tags": ["Marksman"]
+    },
+    {
+      "name": "Tristana",
+      "id": "Tristana",
+      "image": "./assets/img/draft-campeos/Tristana_0.jpg",
+      "tags": ["Marksman"]
+    },
+    {
       "name": "Ziggs",
       "id": "Ziggs",
       "image": "./assets/img/draft-campeos/Ziggs_0.jpg",
@@ -1024,6 +1054,12 @@
       "tags": ["Enchanter", "Support"]
     },
     {
+      "name": "Karma",
+      "id": "Karma",
+      "image": "./assets/img/draft-campeos/Karma_0.jpg",
+      "tags": ["Marksman"]
+    },
+    {
       "name": "Leona",
       "id": "Leona",
       "image": "./assets/img/draft-campeos/Leona_0.jpg",
@@ -1065,7 +1101,7 @@
       "image": "./assets/img/draft-campeos/Nautilus_0.jpg",
       "tags": ["Enchanter", "Support"]
     },
-        {
+    {
       "name": "Neeko ",
       "id": "Neeko",
       "image": "./assets/img/draft-campeos/Neeko_0.jpg",
@@ -1147,6 +1183,12 @@
       "name": "Yuumi",
       "id": "Yuumi",
       "image": "./assets/img/draft-campeos/Yuumi_0.jpg",
+      "tags": ["Enchanter", "Support"]
+    },
+    {
+      "name": "Vel'koz",
+      "id": "Velkoz",
+      "image": "./assets/img/draft-campeos/Velkoz_0.jpg",
       "tags": ["Enchanter", "Support"]
     },
     {
